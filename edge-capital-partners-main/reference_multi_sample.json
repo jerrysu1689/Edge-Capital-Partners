@@ -1,0 +1,157 @@
+    {
+        "accounts": {
+            "U1234567": {
+                "enabled": true,
+                "strategies": {
+                    "Top Overall 2H AAOI nSkew v3 10%SL 10%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "AAOI": {"ibkr_symbol": "AAOI", "instrument_type": "STK", "quantity": 45, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 30M STLD 1Skew v3 5%SL 1%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "STLD": {"ibkr_symbol": "STLD", "instrument_type": "STK", "quantity": 23, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 30M  NSC 1Skew v3 5%SL 1%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "NSC": {"ibkr_symbol": "NSC", "instrument_type": "STK", "quantity": 20, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 2H PRCH nEqual v3 5%SL 20%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "PRCH": {"ibkr_symbol": "PRCH", "instrument_type": "STK", "quantity": 300, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 1H CSCO 1Skew v3 5%SL 15%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "CSCO": {"ibkr_symbol": "CSCO", "instrument_type": "STK", "quantity": 35, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 30M QBTS nSkew ATR v3": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "QBTS": {"ibkr_symbol": "QBTS", "instrument_type": "STK", "quantity": 170, "order_type": "MIDPRICE", "atr": "0.25"}
+                        }
+                    },
+                    "Top Overall 30M ON 1Skew v3 5%SL 1%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "ON": {"ibkr_symbol": "ON", "instrument_type": "STK", "quantity": 150, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 2H SOXL 1Equal v3 20%SL 30%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "SOXL": {"ibkr_symbol": "SOXL", "instrument_type": "STK", "quantity": 30, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 2H SPY 4Skew v3 10%SL 10%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "SPY": {"ibkr_symbol": "SPY", "instrument_type": "STK", "quantity": 30, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 2H HALO nSkew v3 10%SL 50%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "HALO": {"ibkr_symbol": "HALO", "instrument_type": "STK", "quantity": 80, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 1H BIDU 1Skew v3 5%SL 15%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "BIDU": {"ibkr_symbol": "BIDU", "instrument_type": "STK", "quantity": 40, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 30M TPR 1Skew v3 5%SL 1%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "TPR": {"ibkr_symbol": "TPR", "instrument_type": "STK", "quantity": 54, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 2H DAVE 4Skew v3 10%SL 10%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "DAVE": {"ibkr_symbol": "DAVE", "instrument_type": "STK", "quantity": 10, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 27 Top Total Return 24 - 1H AXON 1Skew v3 5%SL 20%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "AXON": {"ibkr_symbol": "AXON", "instrument_type": "STK", "quantity": 6, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 1H AAPL nSkew v3 20%SL 20%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "AAPL": {"ibkr_symbol": "AAPL", "instrument_type": "STK", "quantity": 20, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "30M ZS 4Skew v3 3%SL 10%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "ZS": {"ibkr_symbol": "ZS", "instrument_type": "STK", "quantity": 30, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 2H SPOT nSkew v3 5%SL 10%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "SPOT": {"ibkr_symbol": "SPOT", "instrument_type": "STK", "quantity": 7, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "Top Overall 4H DOCS 4Skew v3 3%SL 20%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "DOCS": {"ibkr_symbol": "DOCS", "instrument_type": "STK", "quantity": 240, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "2H CRSP 4Skew v3 5%SL 3%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "CRSP": {"ibkr_symbol": "CRSP", "instrument_type": "STK", "quantity": 75, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "30M HCA 1Skew v3 5%SL 1%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "HCA": {"ibkr_symbol": "HCA", "instrument_type": "STK", "quantity": 10, "order_type": "MIDPRICE"}
+                        }
+                    },
+                    "2H MU nSkew v3 10%SL 10%TP": {
+                        "trading_hours": {"start": "09:30", "end": "16:01"},
+                        "tickers": {
+                            "MU": {"ibkr_symbol": "MU", "instrument_type": "STK", "quantity": 5, "order_type": "MIDPRICE"}
+                        }
+                    }
+                }
+            },
+            "U1234567": {
+                "enabled": true,
+                "strategies": {
+                    "ECP 1M CL 1Skew v3 0.5SL 1TP HA": {
+                        "trading_hours": {"start": "09:30", "end": "12:01"},
+                        "tickers": {
+                            "CL1!": {"ibkr_symbol": "MCL", "instrument_type": "FUT", "quantity": 3, "order_type": "MKT"}
+                        }
+                    }
+                }
+            },
+            "U1234567": {
+                "enabled": true,
+                "strategies": {
+                    "ECP-MNQ-C-RTH 5M 50SL 20TP": {
+                        "trading_hours": {"start": "09:30", "end": "15:59"},
+                        "tickers": {
+                            "MNQ1!": {"ibkr_symbol": "MNQ", "instrument_type": "FUT", "quantity": 1, "order_type": "MKT"}
+                        }
+                    }
+                }
+            }
+        }
+    }
