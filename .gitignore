@@ -1,0 +1,57 @@
+# ECP proprietary research datasets — never commit
+# All data and output folders, at any project depth.
+**/data/
+**/results/
+**/outputs/
+**/reports/
+**/exports/
+**/downloads/
+**/private/
+**/secrets/
+
+# Raw trade journals, candles, broker statements and analysis exports,
+# even when placed in the project root instead of data/.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.xlsm
+*.parquet
+*.feather
+*.arrow
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.7z
+*.tar
+*.tar.gz
+
+# Credentials and local environment settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+
+# Log files
+*.log
