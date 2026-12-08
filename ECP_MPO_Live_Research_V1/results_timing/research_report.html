@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MPO vs matched random timing</title>
+<style>
+:root {color-scheme: light; font: 15px/1.55 system-ui, sans-serif; color: #172c38; background: #edf3f3;}
+body {margin: 0;}
+header {background:#13353c; color:#f5ffff; padding:2.5rem max(5vw, calc((100vw - 1120px)/2));}
+h1 {margin: 0 0 .35rem; font-size: clamp(1.8rem, 4vw, 2.7rem); letter-spacing: -.045em;}
+header p {margin: 0; color: #bbd8d6;}
+main {max-width:1120px; margin:auto; padding:1.4rem 5vw 3rem;}
+nav {display:flex; flex-wrap:wrap; gap:1rem; margin-bottom:1.3rem;}
+a {color:#1a605d;}
+section {background:#fff; border:1px solid #d8e4e4; border-radius:12px; margin:0 0 1rem; padding:1.5rem;}
+h2 {margin:0 0 .55rem; font-size:1.28rem;}
+h3 {font-size:1rem; margin:.5rem 0;}
+p {margin:.5rem 0 1rem;}
+.headline {font-size:1.13rem; font-weight:650;}
+.muted, .empty {color:#4d6470; font-size:.92rem;}
+.table-wrap {overflow-x:auto;}
+table {width:100%; border-collapse:collapse; white-space:nowrap; font-size:.85rem; font-variant-numeric:tabular-nums;}
+th, td {text-align:right; padding:.65rem .7rem; border-bottom:1px solid #e1eaea;}
+th:first-child, td:first-child {text-align:left;}
+th {background:#e8f3f0; color:#234747;}
+tr:nth-child(even) td {background:#f7faf9;}
+details {margin-top:1rem;}
+summary {cursor:pointer; color:#1a605d; font-weight:600;}
+</style>
+</head>
+<body>
+<header>
+<h1>MPO vs matched random timing</h1>
+<p>Live long trades · 2,000 random portfolios · Dollar P&amp;L after modeled costs</p>
+</header>
+<main>
+<nav aria-label="Report sections">
+<a href="#overall">All trades</a><a href="#post">Recent trades</a>
+<a href="#tickers">By ticker</a><a href="#vix">VIX</a><a href="#methods">Methods</a>
+</nav>
+<section id="overall">
+<h2>All eligible tickers</h2>
+<p class="headline">MPO made +$28,586.92 more than median random trades.</p><p class="muted">834 matched trades from 2024-10-01 to 2026-11-16, out of 2,774 closed journal trades across 222 tickers.</p><div class="table-wrap"><table aria-label="Full period"><thead><tr><th scope="col">Matched trades</th><th scope="col">MPO net</th><th scope="col">Random median</th><th scope="col">Dollar gap</th><th scope="col">MC rank</th><th scope="col">Random ≥ MPO</th><th scope="col">95% gap interval</th><th scope="col">Evidence</th></tr></thead><tbody><tr><td>834</td><td>$19,996.91</td><td>−$8,590.00</td><td>+$28,586.92</td><td>100.00%</td><td>0 / 2,000</td><td>+$15,276.37 to +$41,995.37</td><td>Favors MPO in this sample</td></tr></tbody></table></div>
+</section>
+<section id="post">
+<h2>Entries from 2026-08-01</h2>
+<p class="headline">MPO made +$6,124.63 more than median random trades.</p><p class="muted">215 matched trades from 2026-08-03 to 2026-11-16, out of 280 closed journal trades across 21 tickers.</p><div class="table-wrap"><table aria-label="Recent period"><thead><tr><th scope="col">Matched trades</th><th scope="col">MPO net</th><th scope="col">Random median</th><th scope="col">Dollar gap</th><th scope="col">MC rank</th><th scope="col">Random ≥ MPO</th><th scope="col">95% gap interval</th><th scope="col">Evidence</th></tr></thead><tbody><tr><td>215</td><td>−$1,309.53</td><td>−$7,434.16</td><td>+$6,124.63</td><td>98.00%</td><td>40 / 2,000</td><td>+$3,030.10 to +$9,725.39</td><td>Favors MPO in this sample</td></tr></tbody></table></div>
+<p class="muted">Jerry’s original minimum was 300 matched trades. This period has 215 for combined timing.
+Confirm when the ticker list and rules were frozen before interpreting this split as out of sample.</p>
+</section>
+<section id="tickers">
+<h2>Ticker results and biggest drops</h2>
+<p class="muted">Maximum drawdown is the largest peak-to-trough dollar loss on the daily P&amp;L curve.</p>
+<div class="table-wrap"><table aria-label="Ticker results"><thead><tr><th scope="col">Ticker</th><th scope="col">Trades</th><th scope="col">MPO net</th><th scope="col">Random median</th><th scope="col">Dollar gap</th><th scope="col">MC rank</th><th scope="col">Random ≥ MPO</th><th scope="col">MPO max drop</th><th scope="col">Median random max drop</th></tr></thead><tbody><tr><td>AAOI</td><td>83</td><td>−$112.39</td><td>−$4,652.39</td><td>+$4,540.00</td><td>86.50%</td><td>270 / 2,000</td><td>$4,550.88</td><td>$7,236.11</td></tr><tr><td>AXON</td><td>17</td><td>−$713.48</td><td>−$1,082.05</td><td>+$368.57</td><td>63.70%</td><td>726 / 2,000</td><td>$1,617.12</td><td>$1,716.47</td></tr><tr><td>BITX</td><td>133</td><td>−$5,432.57</td><td>−$4,208.25</td><td>−$1,224.32</td><td>32.25%</td><td>1,355 / 2,000</td><td>$7,011.35</td><td>$6,063.30</td></tr><tr><td>CCJ</td><td>36</td><td>−$547.05</td><td>−$694.49</td><td>+$147.44</td><td>54.20%</td><td>916 / 2,000</td><td>$2,388.53</td><td>$2,321.67</td></tr><tr><td>DAVE</td><td>54</td><td>$6,122.16</td><td>$2,924.70</td><td>+$3,197.46</td><td>89.30%</td><td>214 / 2,000</td><td>$1,924.65</td><td>$3,212.63</td></tr><tr><td>DOCS</td><td>27</td><td>$503.27</td><td>$117.03</td><td>+$386.24</td><td>75.00%</td><td>500 / 2,000</td><td>$555.06</td><td>$627.02</td></tr><tr><td>HCA</td><td>28</td><td>$409.44</td><td>−$520.11</td><td>+$929.55</td><td>92.95%</td><td>141 / 2,000</td><td>$660.26</td><td>$852.35</td></tr><tr><td>MU</td><td>23</td><td>$1,366.61</td><td>$846.16</td><td>+$520.45</td><td>71.30%</td><td>574 / 2,000</td><td>$1,040.54</td><td>$1,100.85</td></tr><tr><td>NSC</td><td>35</td><td>−$809.23</td><td>−$956.24</td><td>+$147.02</td><td>59.00%</td><td>820 / 2,000</td><td>$1,165.92</td><td>$1,307.05</td></tr><tr><td>ON</td><td>115</td><td>$2,820.69</td><td>−$4,046.66</td><td>+$6,867.35</td><td>99.95%</td><td>1 / 2,000</td><td>$1,017.61</td><td>$5,152.22</td></tr><tr><td>PRCH</td><td>40</td><td>$6,215.89</td><td>$2,756.82</td><td>+$3,459.08</td><td>94.85%</td><td>103 / 2,000</td><td>$1,890.47</td><td>$2,791.16</td></tr><tr><td>SOXL</td><td>18</td><td>$3,325.68</td><td>$820.35</td><td>+$2,505.33</td><td>91.60%</td><td>168 / 2,000</td><td>$1,294.39</td><td>$1,850.30</td></tr><tr><td>SPOT</td><td>36</td><td>$3,761.98</td><td>$3,188.72</td><td>+$573.26</td><td>67.25%</td><td>655 / 2,000</td><td>$1,900.26</td><td>$1,505.66</td></tr><tr><td>STLD</td><td>57</td><td>$1,314.03</td><td>−$959.77</td><td>+$2,273.80</td><td>98.75%</td><td>25 / 2,000</td><td>$846.85</td><td>$1,679.45</td></tr><tr><td>TPR</td><td>68</td><td>−$41.36</td><td>−$2,159.62</td><td>+$2,118.26</td><td>94.90%</td><td>102 / 2,000</td><td>$1,451.58</td><td>$3,180.87</td></tr><tr><td>ZS</td><td>64</td><td>$1,813.23</td><td>$373.27</td><td>+$1,439.96</td><td>86.50%</td><td>270 / 2,000</td><td>$2,038.18</td><td>$1,622.60</td></tr></tbody></table></div>
+<details><summary>Entries from 2026-08-01</summary><div class="table-wrap"><table aria-label="Ticker results"><thead><tr><th scope="col">Ticker</th><th scope="col">Trades</th><th scope="col">MPO net</th><th scope="col">Random median</th><th scope="col">Dollar gap</th><th scope="col">MC rank</th><th scope="col">Random ≥ MPO</th><th scope="col">MPO max drop</th><th scope="col">Median random max drop</th></tr></thead><tbody><tr><td>AAOI</td><td>14</td><td>−$2,260.67</td><td>−$1,738.59</td><td>−$522.08</td><td>29.80%</td><td>1,404 / 2,000</td><td>$3,064.70</td><td>$2,621.73</td></tr><tr><td>BITX</td><td>23</td><td>−$754.93</td><td>−$276.81</td><td>−$478.12</td><td>27.65%</td><td>1,447 / 2,000</td><td>$1,117.68</td><td>$952.04</td></tr><tr><td>CCJ</td><td>7</td><td>−$1,046.19</td><td>−$1,101.78</td><td>+$55.59</td><td>55.75%</td><td>885 / 2,000</td><td>$1,368.55</td><td>$1,415.43</td></tr><tr><td>DAVE</td><td>8</td><td>$276.39</td><td>$198.34</td><td>+$78.05</td><td>58.20%</td><td>836 / 2,000</td><td>$485.29</td><td>$429.44</td></tr><tr><td>HCA</td><td>22</td><td>$746.03</td><td>−$70.96</td><td>+$816.99</td><td>98.05%</td><td>39 / 2,000</td><td>$209.29</td><td>$367.58</td></tr><tr><td>MU</td><td>5</td><td>$828.54</td><td>$398.63</td><td>+$429.91</td><td>83.95%</td><td>321 / 2,000</td><td>$1,040.54</td><td>$1,037.06</td></tr><tr><td>NSC</td><td>8</td><td>−$786.55</td><td>−$730.26</td><td>−$56.29</td><td>40.95%</td><td>1,181 / 2,000</td><td>$927.80</td><td>$961.68</td></tr><tr><td>ON</td><td>34</td><td>$57.17</td><td>−$2,277.18</td><td>+$2,334.35</td><td>89.65%</td><td>207 / 2,000</td><td>$1,009.11</td><td>$3,100.72</td></tr><tr><td>PRCH</td><td>4</td><td>$1,633.46</td><td>$1,141.58</td><td>+$491.87</td><td>84.10%</td><td>318 / 2,000</td><td>$375.00</td><td>$375.00</td></tr><tr><td>SOXL</td><td>2</td><td>−$814.28</td><td>−$931.91</td><td>+$117.63</td><td>57.15%</td><td>857 / 2,000</td><td>$1,027.63</td><td>$1,217.56</td></tr><tr><td>SPOT</td><td>1</td><td>$478.64</td><td>$406.73</td><td>+$71.92</td><td>90.40%</td><td>192 / 2,000</td><td>$0.00</td><td>$13.64</td></tr><tr><td>STLD</td><td>23</td><td>$352.33</td><td>−$551.90</td><td>+$904.24</td><td>95.30%</td><td>94 / 2,000</td><td>$368.14</td><td>$994.47</td></tr><tr><td>TPR</td><td>20</td><td>$139.73</td><td>−$990.60</td><td>+$1,130.32</td><td>86.35%</td><td>273 / 2,000</td><td>$788.40</td><td>$1,506.92</td></tr><tr><td>ZS</td><td>44</td><td>−$159.20</td><td>−$350.27</td><td>+$191.07</td><td>56.95%</td><td>861 / 2,000</td><td>$2,038.18</td><td>$1,600.07</td></tr></tbody></table></div></details>
+</section>
+<section id="vix">
+<h2>Results by prior-close VIX</h2>
+<p class="muted">VIX level and five-session direction use the last close before the journal entry.
+Random outcomes are grouped with their matched journal trade. Small samples can swing widely.</p>
+<div class="table-wrap"><table aria-label="Results by VIX regime"><thead><tr><th scope="col">Prior-close regime</th><th scope="col">Trades</th><th scope="col">MPO net</th><th scope="col">Random median</th><th scope="col">Dollar gap</th><th scope="col">MC rank</th></tr></thead><tbody><tr><td>VIX 20+, falling</td><td>30</td><td>$2,399.06</td><td>$2,220.12</td><td>+$178.94</td><td>54.55%</td></tr><tr><td>VIX 20+, flat or rising</td><td>103</td><td>$4,893.21</td><td>$759.61</td><td>+$4,133.60</td><td>89.80%</td></tr><tr><td>VIX &lt; 20, falling</td><td>392</td><td>$5,425.93</td><td>−$6,438.83</td><td>+$11,864.75</td><td>99.20%</td></tr><tr><td>VIX &lt; 20, flat or rising</td><td>309</td><td>$7,278.72</td><td>−$5,289.61</td><td>+$12,568.33</td><td>99.75%</td></tr></tbody></table></div>
+<details><summary>Entries from 2026-08-01</summary><div class="table-wrap"><table aria-label="Results by VIX regime"><thead><tr><th scope="col">Prior-close regime</th><th scope="col">Trades</th><th scope="col">MPO net</th><th scope="col">Random median</th><th scope="col">Dollar gap</th><th scope="col">MC rank</th></tr></thead><tbody><tr><td>VIX 20+, flat or rising</td><td>18</td><td>$389.02</td><td>−$890.63</td><td>+$1,279.65</td><td>86.25%</td></tr><tr><td>VIX &lt; 20, falling</td><td>109</td><td>−$1,229.77</td><td>−$4,445.70</td><td>+$3,215.92</td><td>95.75%</td></tr><tr><td>VIX &lt; 20, flat or rising</td><td>88</td><td>−$468.77</td><td>−$2,122.99</td><td>+$1,654.22</td><td>79.40%</td></tr></tbody></table></div></details>
+</section>
+<section id="methods">
+<h2>Methods and confidence</h2>
+<p><b>Question:</b> Did MPO’s recorded trades earn more than random trades in the same stocks, with similar entry dates and the same holding periods? For each matched journal trade, the simulation picks a random five-minute entry bar within ±2 trading sessions of the recorded entry date, then a random exit bar after the same number of trading sessions. Same-day exits follow the entry bar. Each simulation contains a randomized version of every matched trade.</p>
+<p>Each portfolio uses the original share counts and charges 5 bps plus
+$2.00 per side on both observed and random prices.
+Daily marks include the first close for positions held overnight. P&amp;L uses journal and candle prices
+on the supplied currency and adjustment basis.</p>
+<p>The journal’s entry and exit dates define the reference trade. Random alternatives come from historical five-minute bars, so MPO does not need to be rerun. Random entry and exit dates stay within the displayed study period. Regular-session bars use New York time.</p>
+<p><b>MC rank</b> is the share of simulated portfolios whose P&amp;L was strictly lower than MPO’s. It ranks MPO against this particular random-trade rule, not the probability that MPO has skill.
+<b>95% gap interval</b> resamples 10-session blocks of paired daily paths
+(1,000 resamples), preserving the same dates across tickers.
+It measures sampling sensitivity under this model. Execution assumptions and ticker selection can still affect the result.
+A zero-crossing interval is marked uncertain. Ticker and VIX ranks are exploratory.</p>
+<p class="muted">16 price files loaded. 1,940 journal trades failed the base match.</p>
+</section>
+</main>
+</body></html>

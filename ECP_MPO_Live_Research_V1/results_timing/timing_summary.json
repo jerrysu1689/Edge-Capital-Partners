@@ -1,0 +1,790 @@
+{
+  "settings": {
+    "journal": "ECP Live Trades (1).xlsx",
+    "vix": "VIX_index_1_day_RTH1_20060101_20261202.csv",
+    "prices_dir": "data/prices",
+    "ticker": "ALL",
+    "simulations": 2000,
+    "seed": 11,
+    "window_days": 2,
+    "post_start": "2026-08-01",
+    "slippage_bps": 5.0,
+    "commission_per_order": 2.0,
+    "block_days": 10,
+    "bootstrap_runs": 1000,
+    "out": "results_timing",
+    "covered_tickers": 16
+  },
+  "journal_quality": {
+    "source_sheet": "Trading Strategy (2)",
+    "main_closed_trades": 2774,
+    "main_open_positions": 11,
+    "extra_rows_outside_main_table": 18,
+    "invalid_main_rows": 6,
+    "invalid_examples": [
+      {
+        "row": 317,
+        "ticker": "FAS",
+        "reason": "Invalid exit date or price"
+      },
+      {
+        "row": 1191,
+        "ticker": "TPR",
+        "reason": "Invalid exit date or price"
+      },
+      {
+        "row": 1502,
+        "ticker": "HCA",
+        "reason": "Invalid exit date or price"
+      },
+      {
+        "row": 1508,
+        "ticker": "PLTR",
+        "reason": "Invalid exit date or price"
+      },
+      {
+        "row": 1627,
+        "ticker": "SPOT",
+        "reason": "Invalid exit date or price"
+      },
+      {
+        "row": 2580,
+        "ticker": "DAVE",
+        "reason": "Invalid exit date or price"
+      }
+    ]
+  },
+  "input_sha256": {
+    "ECP Live Trades (1).xlsx": "13a0419084c9e65b65b2bec9c1000dd54455fc50d78c1d5b188a1020b7494fff",
+    "VIX_index_1_day_RTH1_20060101_20261202.csv": "1b03e396ea77b8d3cf56dccb8b0ab64a7be1f424ce00e459e846d64c24ce1aa6"
+  },
+  "prices": {
+    "AAOI": {
+      "file": "data/prices/AAOI_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115378,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115378
+    },
+    "AXON": {
+      "file": "data/prices/AXON_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "BITX": {
+      "file": "data/prices/BITX_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 66867,
+      "first": "2023-06-27 09:30:00-04:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 66867
+    },
+    "CCJ": {
+      "file": "data/prices/CCJ_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "DAVE": {
+      "file": "data/prices/DAVE_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 95083,
+      "first": "2022-01-06 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 95083
+    },
+    "DOCS": {
+      "file": "data/prices/DOCS_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 106062,
+      "first": "2021-06-24 13:15:00-04:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 106062
+    },
+    "HCA": {
+      "file": "data/prices/HCA_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "MU": {
+      "file": "data/prices/MU_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "NSC": {
+      "file": "data/prices/NSC_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 114609,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 114609
+    },
+    "ON": {
+      "file": "data/prices/ON_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "PRCH": {
+      "file": "data/prices/PRCH_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "SOXL": {
+      "file": "data/prices/SOXL_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "SPOT": {
+      "file": "data/prices/SPOT_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "STLD": {
+      "file": "data/prices/STLD_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "TPR": {
+      "file": "data/prices/TPR_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    },
+    "ZS": {
+      "file": "data/prices/ZS_5_mins_RTH1_20210101_20261201.csv",
+      "bars": 115389,
+      "first": "2021-01-04 09:30:00-05:00",
+      "last": "2026-12-01 12:10:00-05:00",
+      "manifest_status": "matched",
+      "manifest_bars": 115389
+    }
+  },
+  "price_errors": {},
+  "duplicate_price_files": [],
+  "base_exclusions": 1940,
+  "scopes": {
+    "all": {
+      "overview": [
+        {
+          "test": "combined",
+          "trades": 834,
+          "approximate": 0,
+          "mpo_pnl": 19996.91073030016,
+          "random_median_pnl": -8590.00488057502,
+          "advantage": 28586.915610875178,
+          "mc_rank": 100.0,
+          "mc_tail_count": 0,
+          "mc_p": 0.0004997501249375312,
+          "simulations": 2000,
+          "mpo_drawdown": 8800.15498,
+          "random_median_drawdown": 18301.297003075,
+          "interval": [
+            15276.373974468142,
+            41995.37368638081
+          ]
+        }
+      ],
+      "tickers": [
+        {
+          "test": "combined",
+          "ticker": "MU",
+          "trades": 23,
+          "approximate": 0,
+          "mpo_pnl": 1366.6114750000006,
+          "random_median_pnl": 846.15779,
+          "advantage": 520.4536850000006,
+          "mc_rank": 71.3,
+          "mc_tail_count": 574,
+          "mc_p": 0.28735632183908044,
+          "simulations": 2000,
+          "mpo_drawdown": 1040.5375500000005,
+          "random_median_drawdown": 1100.8495125000002
+        },
+        {
+          "test": "combined",
+          "ticker": "SOXL",
+          "trades": 18,
+          "approximate": 0,
+          "mpo_pnl": 3325.6785250000016,
+          "random_median_pnl": 820.3523250000014,
+          "advantage": 2505.3262000000004,
+          "mc_rank": 91.6,
+          "mc_tail_count": 168,
+          "mc_p": 0.08445777111444278,
+          "simulations": 2000,
+          "mpo_drawdown": 1294.3875,
+          "random_median_drawdown": 1850.3007625000002
+        },
+        {
+          "test": "combined",
+          "ticker": "BITX",
+          "trades": 133,
+          "approximate": 0,
+          "mpo_pnl": -5432.574274999992,
+          "random_median_pnl": -4208.254940000004,
+          "advantage": -1224.3193349999874,
+          "mc_rank": 32.25,
+          "mc_tail_count": 1355,
+          "mc_p": 0.6776611694152923,
+          "simulations": 2000,
+          "mpo_drawdown": 7011.354424999991,
+          "random_median_drawdown": 6063.295029999994
+        },
+        {
+          "test": "combined",
+          "ticker": "SPOT",
+          "trades": 36,
+          "approximate": 0,
+          "mpo_pnl": 3761.9792949999955,
+          "random_median_pnl": 3188.720802500002,
+          "advantage": 573.2584924999937,
+          "mc_rank": 67.25,
+          "mc_tail_count": 655,
+          "mc_p": 0.3278360819590205,
+          "simulations": 2000,
+          "mpo_drawdown": 1900.2620299999999,
+          "random_median_drawdown": 1505.6585274999989
+        },
+        {
+          "test": "combined",
+          "ticker": "DOCS",
+          "trades": 27,
+          "approximate": 0,
+          "mpo_pnl": 503.2696750000016,
+          "random_median_pnl": 117.03405750000084,
+          "advantage": 386.2356175000008,
+          "mc_rank": 75.0,
+          "mc_tail_count": 500,
+          "mc_p": 0.25037481259370314,
+          "simulations": 2000,
+          "mpo_drawdown": 555.0553749999985,
+          "random_median_drawdown": 627.0212524999989
+        },
+        {
+          "test": "combined",
+          "ticker": "CCJ",
+          "trades": 36,
+          "approximate": 0,
+          "mpo_pnl": -547.0508600000021,
+          "random_median_pnl": -694.4923824999989,
+          "advantage": 147.44152249999684,
+          "mc_rank": 54.2,
+          "mc_tail_count": 916,
+          "mc_p": 0.45827086456771615,
+          "simulations": 2000,
+          "mpo_drawdown": 2388.5256600000007,
+          "random_median_drawdown": 2321.665714999999
+        },
+        {
+          "test": "combined",
+          "ticker": "PRCH",
+          "trades": 40,
+          "approximate": 0,
+          "mpo_pnl": 6215.893060000002,
+          "random_median_pnl": 2756.817066224996,
+          "advantage": 3459.0759937750063,
+          "mc_rank": 94.85,
+          "mc_tail_count": 103,
+          "mc_p": 0.051974012993503245,
+          "simulations": 2000,
+          "mpo_drawdown": 1890.465639999999,
+          "random_median_drawdown": 2791.1579275000004
+        },
+        {
+          "test": "combined",
+          "ticker": "AXON",
+          "trades": 17,
+          "approximate": 0,
+          "mpo_pnl": -713.4789246998512,
+          "random_median_pnl": -1082.0524175000028,
+          "advantage": 368.5734928001516,
+          "mc_rank": 63.7,
+          "mc_tail_count": 726,
+          "mc_p": 0.3633183408295852,
+          "simulations": 2000,
+          "mpo_drawdown": 1617.1249099999993,
+          "random_median_drawdown": 1716.472284999999
+        },
+        {
+          "test": "combined",
+          "ticker": "AAOI",
+          "trades": 83,
+          "approximate": 0,
+          "mpo_pnl": -112.38792999999919,
+          "random_median_pnl": -4652.391902224996,
+          "advantage": 4540.003972224997,
+          "mc_rank": 86.5,
+          "mc_tail_count": 270,
+          "mc_p": 0.13543228385807096,
+          "simulations": 2000,
+          "mpo_drawdown": 4550.878100000002,
+          "random_median_drawdown": 7236.105129274998
+        },
+        {
+          "test": "combined",
+          "ticker": "DAVE",
+          "trades": 54,
+          "approximate": 0,
+          "mpo_pnl": 6122.160430000003,
+          "random_median_pnl": 2924.701942500001,
+          "advantage": 3197.4584875000014,
+          "mc_rank": 89.3,
+          "mc_tail_count": 214,
+          "mc_p": 0.10744627686156921,
+          "simulations": 2000,
+          "mpo_drawdown": 1924.6487699999984,
+          "random_median_drawdown": 3212.6292850000023
+        },
+        {
+          "test": "combined",
+          "ticker": "ZS",
+          "trades": 64,
+          "approximate": 0,
+          "mpo_pnl": 1813.2310500000035,
+          "random_median_pnl": 373.2675125000022,
+          "advantage": 1439.9635375000012,
+          "mc_rank": 86.5,
+          "mc_tail_count": 270,
+          "mc_p": 0.13543228385807096,
+          "simulations": 2000,
+          "mpo_drawdown": 2038.1814999999976,
+          "random_median_drawdown": 1622.5959749999981
+        },
+        {
+          "test": "combined",
+          "ticker": "ON",
+          "trades": 115,
+          "approximate": 0,
+          "mpo_pnl": 2820.693550000006,
+          "random_median_pnl": -4046.656587499998,
+          "advantage": 6867.350137500003,
+          "mc_rank": 99.95,
+          "mc_tail_count": 1,
+          "mc_p": 0.0009995002498750624,
+          "simulations": 2000,
+          "mpo_drawdown": 1017.6119499999984,
+          "random_median_drawdown": 5152.222237499999
+        },
+        {
+          "test": "combined",
+          "ticker": "STLD",
+          "trades": 57,
+          "approximate": 0,
+          "mpo_pnl": 1314.0340399999982,
+          "random_median_pnl": -959.7680974999984,
+          "advantage": 2273.8021374999967,
+          "mc_rank": 98.75,
+          "mc_tail_count": 25,
+          "mc_p": 0.012993503248375811,
+          "simulations": 2000,
+          "mpo_drawdown": 846.8529000000012,
+          "random_median_drawdown": 1679.4511874999976
+        },
+        {
+          "test": "combined",
+          "ticker": "TPR",
+          "trades": 68,
+          "approximate": 0,
+          "mpo_pnl": -41.35894000000417,
+          "random_median_pnl": -2159.6207125000024,
+          "advantage": 2118.261772499998,
+          "mc_rank": 94.9,
+          "mc_tail_count": 102,
+          "mc_p": 0.05147426286856572,
+          "simulations": 2000,
+          "mpo_drawdown": 1451.5809700000002,
+          "random_median_drawdown": 3180.8676349999982
+        },
+        {
+          "test": "combined",
+          "ticker": "HCA",
+          "trades": 28,
+          "approximate": 0,
+          "mpo_pnl": 409.43894999999907,
+          "random_median_pnl": -520.1084374999996,
+          "advantage": 929.5473874999986,
+          "mc_rank": 92.95,
+          "mc_tail_count": 141,
+          "mc_p": 0.07096451774112944,
+          "simulations": 2000,
+          "mpo_drawdown": 660.2582500000001,
+          "random_median_drawdown": 852.3491374999996
+        },
+        {
+          "test": "combined",
+          "ticker": "NSC",
+          "trades": 35,
+          "approximate": 0,
+          "mpo_pnl": -809.2283899999993,
+          "random_median_pnl": -956.2435274999984,
+          "advantage": 147.01513749999913,
+          "mc_rank": 59.0,
+          "mc_tail_count": 820,
+          "mc_p": 0.4102948525737131,
+          "simulations": 2000,
+          "mpo_drawdown": 1165.9160000000013,
+          "random_median_drawdown": 1307.0496925000007
+        }
+      ],
+      "vix": [
+        {
+          "test": "combined",
+          "regime": "VIX 20+, falling",
+          "trades": 30,
+          "mpo_pnl": 2399.057825000002,
+          "random_median_pnl": 2220.122352100002,
+          "advantage": 178.93547290000015,
+          "mc_rank": 54.55,
+          "mc_tail_count": 909,
+          "mc_p": 0.4547726136931534,
+          "simulations": 2000
+        },
+        {
+          "test": "combined",
+          "regime": "VIX 20+, flat or rising",
+          "trades": 103,
+          "mpo_pnl": 4893.207359999998,
+          "random_median_pnl": 759.6123517749978,
+          "advantage": 4133.595008225,
+          "mc_rank": 89.8,
+          "mc_tail_count": 204,
+          "mc_p": 0.1024487756121939,
+          "simulations": 2000
+        },
+        {
+          "test": "combined",
+          "regime": "VIX < 20, falling",
+          "trades": 392,
+          "mpo_pnl": 5425.925590000002,
+          "random_median_pnl": -6438.827499499996,
+          "advantage": 11864.753089499998,
+          "mc_rank": 99.2,
+          "mc_tail_count": 16,
+          "mc_p": 0.00849575212393803,
+          "simulations": 2000
+        },
+        {
+          "test": "combined",
+          "regime": "VIX < 20, flat or rising",
+          "trades": 309,
+          "mpo_pnl": 7278.71995530016,
+          "random_median_pnl": -5289.606669974997,
+          "advantage": 12568.326625275156,
+          "mc_rank": 99.75,
+          "mc_tail_count": 5,
+          "mc_p": 0.0029985007496251873,
+          "simulations": 2000
+        }
+      ],
+      "journal_trades": 2774,
+      "journal_tickers": 222,
+      "first": "2024-10-01",
+      "last": "2026-11-16"
+    },
+    "post": {
+      "overview": [
+        {
+          "test": "combined",
+          "trades": 215,
+          "approximate": 0,
+          "mpo_pnl": -1309.5306999999964,
+          "random_median_pnl": -7434.163019374999,
+          "advantage": 6124.632319375002,
+          "mc_rank": 98.0,
+          "mc_tail_count": 40,
+          "mc_p": 0.02048975512243878,
+          "simulations": 2000,
+          "mpo_drawdown": 4315.204684999994,
+          "random_median_drawdown": 8922.361570749998,
+          "interval": [
+            3030.0978545843686,
+            9725.391992959389
+          ]
+        }
+      ],
+      "tickers": [
+        {
+          "test": "combined",
+          "ticker": "MU",
+          "trades": 5,
+          "approximate": 0,
+          "mpo_pnl": 828.543875,
+          "random_median_pnl": 398.6298375000008,
+          "advantage": 429.91403749999915,
+          "mc_rank": 83.95,
+          "mc_tail_count": 321,
+          "mc_p": 0.16091954022988506,
+          "simulations": 2000,
+          "mpo_drawdown": 1040.5375500000005,
+          "random_median_drawdown": 1037.0596375000005
+        },
+        {
+          "test": "combined",
+          "ticker": "SOXL",
+          "trades": 2,
+          "approximate": 0,
+          "mpo_pnl": -814.2815999999996,
+          "random_median_pnl": -931.9113499999996,
+          "advantage": 117.62975000000006,
+          "mc_rank": 57.15,
+          "mc_tail_count": 857,
+          "mc_p": 0.4287856071964018,
+          "simulations": 2000,
+          "mpo_drawdown": 1027.6268499999994,
+          "random_median_drawdown": 1217.5615500000001
+        },
+        {
+          "test": "combined",
+          "ticker": "BITX",
+          "trades": 23,
+          "approximate": 0,
+          "mpo_pnl": -754.9287499999966,
+          "random_median_pnl": -276.8123750000002,
+          "advantage": -478.1163749999964,
+          "mc_rank": 27.65,
+          "mc_tail_count": 1447,
+          "mc_p": 0.7236381809095452,
+          "simulations": 2000,
+          "mpo_drawdown": 1117.6842999999976,
+          "random_median_drawdown": 952.0400249999986
+        },
+        {
+          "test": "combined",
+          "ticker": "SPOT",
+          "trades": 1,
+          "approximate": 0,
+          "mpo_pnl": 478.6438499999998,
+          "random_median_pnl": 406.72709999999984,
+          "advantage": 71.91674999999998,
+          "mc_rank": 90.4,
+          "mc_tail_count": 192,
+          "mc_p": 0.09645177411294353,
+          "simulations": 2000,
+          "mpo_drawdown": 0.0,
+          "random_median_drawdown": 13.64490000000016
+        },
+        {
+          "test": "combined",
+          "ticker": "CCJ",
+          "trades": 7,
+          "approximate": 0,
+          "mpo_pnl": -1046.194800000001,
+          "random_median_pnl": -1101.7815875000001,
+          "advantage": 55.58678749999922,
+          "mc_rank": 55.75,
+          "mc_tail_count": 885,
+          "mc_p": 0.4427786106946527,
+          "simulations": 2000,
+          "mpo_drawdown": 1368.5483000000008,
+          "random_median_drawdown": 1415.4343875
+        },
+        {
+          "test": "combined",
+          "ticker": "PRCH",
+          "trades": 4,
+          "approximate": 0,
+          "mpo_pnl": 1633.4555000000007,
+          "random_median_pnl": 1141.583,
+          "advantage": 491.8725000000006,
+          "mc_rank": 84.1,
+          "mc_tail_count": 318,
+          "mc_p": 0.15942028985507245,
+          "simulations": 2000,
+          "mpo_drawdown": 375.0,
+          "random_median_drawdown": 375.0
+        },
+        {
+          "test": "combined",
+          "ticker": "AAOI",
+          "trades": 14,
+          "approximate": 0,
+          "mpo_pnl": -2260.668100000001,
+          "random_median_pnl": -1738.589795625001,
+          "advantage": -522.0783043749998,
+          "mc_rank": 29.8,
+          "mc_tail_count": 1404,
+          "mc_p": 0.7021489255372314,
+          "simulations": 2000,
+          "mpo_drawdown": 3064.697025,
+          "random_median_drawdown": 2621.7289038749996
+        },
+        {
+          "test": "combined",
+          "ticker": "DAVE",
+          "trades": 8,
+          "approximate": 0,
+          "mpo_pnl": 276.391349999999,
+          "random_median_pnl": 198.3443500000004,
+          "advantage": 78.04699999999863,
+          "mc_rank": 58.2,
+          "mc_tail_count": 836,
+          "mc_p": 0.41829085457271364,
+          "simulations": 2000,
+          "mpo_drawdown": 485.29275000000064,
+          "random_median_drawdown": 429.4399625000011
+        },
+        {
+          "test": "combined",
+          "ticker": "ZS",
+          "trades": 44,
+          "approximate": 0,
+          "mpo_pnl": -159.20134999999547,
+          "random_median_pnl": -350.27168749999925,
+          "advantage": 191.07033750000377,
+          "mc_rank": 56.95,
+          "mc_tail_count": 861,
+          "mc_p": 0.4307846076961519,
+          "simulations": 2000,
+          "mpo_drawdown": 2038.1814999999967,
+          "random_median_drawdown": 1600.072137499998
+        },
+        {
+          "test": "combined",
+          "ticker": "ON",
+          "trades": 34,
+          "approximate": 0,
+          "mpo_pnl": 57.16877500000402,
+          "random_median_pnl": -2277.1767250000003,
+          "advantage": 2334.3455000000044,
+          "mc_rank": 89.65,
+          "mc_tail_count": 207,
+          "mc_p": 0.10394802598700649,
+          "simulations": 2000,
+          "mpo_drawdown": 1009.109749999996,
+          "random_median_drawdown": 3100.7224000000015
+        },
+        {
+          "test": "combined",
+          "ticker": "STLD",
+          "trades": 23,
+          "approximate": 0,
+          "mpo_pnl": 352.332169999998,
+          "random_median_pnl": -551.9037449999989,
+          "advantage": 904.2359149999969,
+          "mc_rank": 95.3,
+          "mc_tail_count": 94,
+          "mc_p": 0.047476261869065464,
+          "simulations": 2000,
+          "mpo_drawdown": 368.1356750000018,
+          "random_median_drawdown": 994.4738499999997
+        },
+        {
+          "test": "combined",
+          "ticker": "TPR",
+          "trades": 20,
+          "approximate": 0,
+          "mpo_pnl": 139.72867999999752,
+          "random_median_pnl": -990.5959400000008,
+          "advantage": 1130.3246199999983,
+          "mc_rank": 86.35,
+          "mc_tail_count": 273,
+          "mc_p": 0.13693153423288357,
+          "simulations": 2000,
+          "mpo_drawdown": 788.3975800000007,
+          "random_median_drawdown": 1506.9231249999998
+        },
+        {
+          "test": "combined",
+          "ticker": "HCA",
+          "trades": 22,
+          "approximate": 0,
+          "mpo_pnl": 746.0301999999992,
+          "random_median_pnl": -70.96164999999968,
+          "advantage": 816.991849999999,
+          "mc_rank": 98.05,
+          "mc_tail_count": 39,
+          "mc_p": 0.01999000499750125,
+          "simulations": 2000,
+          "mpo_drawdown": 209.29165000000043,
+          "random_median_drawdown": 367.57872499999996
+        },
+        {
+          "test": "combined",
+          "ticker": "NSC",
+          "trades": 8,
+          "approximate": 0,
+          "mpo_pnl": -786.5505000000006,
+          "random_median_pnl": -730.2560000000001,
+          "advantage": -56.29450000000054,
+          "mc_rank": 40.95,
+          "mc_tail_count": 1181,
+          "mc_p": 0.5907046476761619,
+          "simulations": 2000,
+          "mpo_drawdown": 927.7950999999997,
+          "random_median_drawdown": 961.6842000000007
+        }
+      ],
+      "vix": [
+        {
+          "test": "combined",
+          "regime": "VIX 20+, flat or rising",
+          "trades": 18,
+          "mpo_pnl": 389.01568000000185,
+          "random_median_pnl": -890.6324684999989,
+          "advantage": 1279.6481485000008,
+          "mc_rank": 86.25,
+          "mc_tail_count": 275,
+          "mc_p": 0.13793103448275862,
+          "simulations": 2000
+        },
+        {
+          "test": "combined",
+          "regime": "VIX < 20, falling",
+          "trades": 109,
+          "mpo_pnl": -1229.7745349999998,
+          "random_median_pnl": -4445.698608375,
+          "advantage": 3215.9240733750003,
+          "mc_rank": 95.75,
+          "mc_tail_count": 85,
+          "mc_p": 0.04297851074462768,
+          "simulations": 2000
+        },
+        {
+          "test": "combined",
+          "regime": "VIX < 20, flat or rising",
+          "trades": 88,
+          "mpo_pnl": -468.77184499999737,
+          "random_median_pnl": -2122.9933137499975,
+          "advantage": 1654.22146875,
+          "mc_rank": 79.4,
+          "mc_tail_count": 412,
+          "mc_p": 0.2063968015992004,
+          "simulations": 2000
+        }
+      ],
+      "journal_trades": 280,
+      "journal_tickers": 21,
+      "first": "2026-08-03",
+      "last": "2026-11-16"
+    }
+  }
+}

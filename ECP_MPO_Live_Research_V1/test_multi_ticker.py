@@ -26,7 +26,7 @@ def test_two_tickers():
                 rows.append({'ticker':symbol,'entry':dates[e],'exit':dates[x],
                              'shares':shares,'pnl':25.,'ret':.02,'cost':1000.})
         trades=pd.DataFrame(rows)
-        result,runs=run_multi_ticker_mc(trades,folder,100,11,5,2,'ALL')
+        result,runs=run_multi_ticker_mc(trades,folder,100,11,5,2,'ALL',method='legacy_session')
         assert result['simulated_tickers']==2
         assert result['scopes']['all']['eligible_trades']==4
         assert result['scopes']['all']['covered_tickers']==2
@@ -36,9 +36,9 @@ def test_two_tickers():
         assert result['scopes']['all']['reference_eligible_pnl'] != 100
         assert result['scopes']['all']['random_runs_at_or_above_reference'] >= 0
         assert result['scopes']['post']['eligible_trades']==2
-        result2,runs2=run_multi_ticker_mc(trades,folder,100,11,5,2,'ALL')
+        result2,runs2=run_multi_ticker_mc(trades,folder,100,11,5,2,'ALL',method='legacy_session')
         pd.testing.assert_frame_equal(runs['all'],runs2['all'])
-        only,_=run_multi_ticker_mc(trades,folder,100,11,5,2,'AAOI')
+        only,_=run_multi_ticker_mc(trades,folder,100,11,5,2,'AAOI',method='legacy_session')
         assert only['simulated_tickers']==1
         print('Multi-ticker discovery, deterministic combined MC and OOS tests passed')
 
